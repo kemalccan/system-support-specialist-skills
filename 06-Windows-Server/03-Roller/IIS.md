@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › IIS
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › IIS</sub>
 
 # IIS (Internet Information Services) - Web Sunucusu
 
@@ -38,4 +38,4 @@
 - Microsoft - IIS: https://learn.microsoft.com/iis/
 
 ---
-İlgili: [DNS](DNS.md) · [WSUS](WSUS.md) · [Fortigate VIP (siteyi dışarı açmak)](../../04-Fortinet-Fortigate/Firewall-Policy-NAT-VIP.md#virtual-ip-vip---port-forwarding--dnat)
+<sub>İlgili: [DNS](DNS.md) · [WSUS](WSUS.md) · [Fortigate VIP (siteyi dışarı açmak)](../../04-Fortinet-Fortigate/Firewall-Policy-NAT-VIP.md#virtual-ip-vip---port-forwarding--dnat)</sub>

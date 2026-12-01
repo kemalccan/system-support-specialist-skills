@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Fortigate](README.md) › Troubleshooting
+<sub>[🏠 Ana Sayfa](../README.md) › [Fortigate](README.md) › Troubleshooting</sub>
 
 # Fortigate Troubleshooting
 
@@ -71,4 +71,4 @@ diagnose debug reset
 - Fortinet Community Technical Tips (arama: "debug flow", "sniffer"): https://community.fortinet.com
 
 ---
-İlgili: [CLI](CLI.md) · [VPN](VPN.md) · [Ağ İzleme (Wireshark)](../03-Network-Security/Ag-Izleme.md)
+<sub>İlgili: [CLI](CLI.md) · [VPN](VPN.md) · [Ağ İzleme (Wireshark)](../03-Network-Security/Ag-Izleme.md)</sub>

@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Linux](README.md) › Temel Komutlar
+<sub>[🏠 Ana Sayfa](../README.md) › [Linux](README.md) › Temel Komutlar</sub>
 
 # Linux Temel Komutlar
 
@@ -73,4 +73,4 @@
 - `/tmp` --- geçici dosyalar
 
 ---
-İlgili: [AlmaLinux](AlmaLinux.md) · [SSH Hataları](../02-Cisco/05-Troubleshooting/SSH-Hatalari.md) · [Nmap](../03-Network-Security/Nmap.md)
+<sub>İlgili: [AlmaLinux](AlmaLinux.md) · [SSH Hataları](../02-Cisco/05-Troubleshooting/SSH-Hatalari.md) · [Nmap](../03-Network-Security/Nmap.md)</sub>

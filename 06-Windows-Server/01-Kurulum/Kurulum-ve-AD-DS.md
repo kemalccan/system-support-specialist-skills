@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › Kurulum ve AD DS
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › Kurulum ve AD DS</sub>
 
 # Adım Adım Windows Server Kurulumu ve Active Directory (AD DS)
 
@@ -57,4 +57,4 @@ Install-ADDSForest -DomainName "ad.kemalck.com" -DomainNetbiosName "KEMALCK" -In
 - Microsoft - Active Directory domain naming (best practices): https://learn.microsoft.com/en-us/archive/technet-wiki/34981.active-directory-best-practices-for-internal-domain-and-network-names
 
 ---
-İlgili: [FSMO ve ADC](../02-Active-Directory/FSMO-ve-ADC.md) · [DNS](../03-Roller/DNS.md) · [DHCP](../03-Roller/DHCP.md) · [GPO](../02-Active-Directory/GPO.md)
+<sub>İlgili: [FSMO ve ADC](../02-Active-Directory/FSMO-ve-ADC.md) · [DNS](../03-Roller/DNS.md) · [DHCP](../03-Roller/DHCP.md) · [GPO](../02-Active-Directory/GPO.md)</sub>

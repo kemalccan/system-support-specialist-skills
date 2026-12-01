@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Linux](README.md) › AlmaLinux
+<sub>[🏠 Ana Sayfa](../README.md) › [Linux](README.md) › AlmaLinux</sub>
 
 # AlmaLinux (RHEL Tabanlı)
 
@@ -69,4 +69,4 @@ wget -O csalinux.sh https://raw.githubusercontent.com/csadigital/Linux/main/csal
 > ⚠️ **Dikkat:** İnternetten indirilen bir script'i `sudo` ile çalıştırmak, o script'e sunucunuzda **tam yetki** vermek demektir. Çalıştırmadan önce içeriğini `less csalinux.sh` ile okuyun, ne yaptığını anlayın ve önce test sunucusunda deneyin. Üretim sunucularında resmi paketleri tercih edin.
 
 ---
-İlgili: [Linux Temel Komutlar](Linux-Temel-Komutlar.md) · [Hping kurulumu](../03-Network-Security/Hping.md#kurulum)
+<sub>İlgili: [Linux Temel Komutlar](Linux-Temel-Komutlar.md) · [Hping kurulumu](../03-Network-Security/Hping.md#kurulum)</sub>

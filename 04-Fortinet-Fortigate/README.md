@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › Fortinet Fortigate
+<sub>[🏠 Ana Sayfa](../README.md) › Fortinet Fortigate</sub>
 
 # 🔥 Fortinet FortiGate - UTM / NGFW
 
@@ -7,8 +7,13 @@
 |---|---|
 | [İlk Kurulum](Ilk-Kurulum.md) | İlk kurulum sonrası yapılacaklar listesi, interface, static route, policy, sıkılaştırma |
 | [Firewall Policy, NAT ve VIP](Firewall-Policy-NAT-VIP.md) | Policy mantığı, address/service objeleri, SNAT, Virtual IP (port forwarding) |
-| [Güvenlik Profilleri](#güvenlik-özellikleri) | Antivirüs, Web Filter, IPS, DLP (bu sayfada) |
+| [Güvenlik Profilleri](Guvenlik-Profilleri.md) | SSL inspection, AV, Web/DNS Filter, App Control, IPS, DLP adım adım |
+| [Kullanıcı Doğrulama (LDAP / FSSO)](Kullanici-Dogrulama-LDAP-FSSO.md) | AD entegrasyonu, kullanıcı/grup bazlı policy, FSSO |
 | [VPN](VPN.md) | IPsec Site-to-Site, Remote Access (dial-up IPsec), FortiOS 7.6.3 SSL VPN değişikliği |
+| [SD-WAN](SD-WAN.md) | Çift hat, Performance SLA, SD-WAN kuralları |
+| [HA](HA.md) | Active-Passive cluster, heartbeat, failover testi |
+| [Yönetim, Firmware ve Loglama](Yonetim-Firmware-Log.md) | Firmware upgrade path, admin profilleri, local-in policy, DoS policy, syslog/FortiAnalyzer |
+| [Security Fabric (FortiSwitch / FortiAP)](Security-Fabric-FortiSwitch-FortiAP.md) | FortiLink ile switch yönetimi, dahili WLC ile FortiAP |
 | [CLI](CLI.md) | Port yapılandırma, sistem bilgisi, yedekleme, NTP |
 | [Troubleshooting](Troubleshooting.md) | `diagnose sniffer packet`, `debug flow`, session tablosu |
 
@@ -88,4 +93,8 @@ Fortigate gibi günümüz firewall'ları aslında **UTM** ("Unified Threat Manag
 - Fortinet Community (Technical Tips): https://community.fortinet.com
 
 ---
-Önceki: [🛡️ Network Security](../03-Network-Security/README.md) · Sonraki: [🪟 Windows](../05-Windows/README.md)
+<p align="center">
+<a href="../03-Network-Security/README.md"><img src="https://img.shields.io/badge/%C3%96nceki-Network_Security-8250df?style=flat-square" alt="Önceki Network Security"></a>
+<a href="../README.md"><img src="https://img.shields.io/badge/Ana-Sayfa-24292f?style=flat-square" alt="Ana Sayfa"></a>
+<a href="../05-Windows/README.md"><img src="https://img.shields.io/badge/Sonraki-Windows-0078d4?style=flat-square" alt="Sonraki Windows"></a>
+</p>

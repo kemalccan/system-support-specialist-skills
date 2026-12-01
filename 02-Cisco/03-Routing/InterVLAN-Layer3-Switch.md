@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › InterVLAN - Layer 3 Switch (SVI)
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › InterVLAN - Layer 3 Switch (SVI)</sub>
 
 # Layer 3 Switch (Multilayer) ile InterVLAN Routing (SVI)
 
@@ -80,4 +80,4 @@ Switch(config)#ip routing
 - `show interfaces trunk`
 
 ---
-İlgili: [Router on a Stick](InterVLAN-Router-on-a-Stick.md) · [Layer 3 Routed Port](Layer3-Routed-Port-EtherChannel.md) · [Router DHCP](Router-DHCP.md)
+<sub>İlgili: [Router on a Stick](InterVLAN-Router-on-a-Stick.md) · [Layer 3 Routed Port](Layer3-Routed-Port-EtherChannel.md) · [Router DHCP](Router-DHCP.md)</sub>

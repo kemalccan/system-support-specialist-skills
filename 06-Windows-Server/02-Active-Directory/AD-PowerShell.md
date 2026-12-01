@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › AD Kullanıcı Yönetimi ve PowerShell
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › AD Kullanıcı Yönetimi ve PowerShell</sub>
 
 # Active Directory Kullanıcı / Grup Yönetimi ve PowerShell
 
@@ -123,4 +123,4 @@ Get-ADObject -Filter 'samaccountname -eq "ali.yilmaz"' -IncludeDeletedObjects | 
 - Microsoft - ActiveDirectory PowerShell modülü: https://learn.microsoft.com/powershell/module/activedirectory/
 
 ---
-İlgili: [GPO](GPO.md) · [FSMO ve ADC](FSMO-ve-ADC.md) · [PowerShell (Temel)](../../05-Windows/PowerShell.md) · [File Server](../03-Roller/File-Server.md)
+<sub>İlgili: [GPO](GPO.md) · [FSMO ve ADC](FSMO-ve-ADC.md) · [PowerShell (Temel)](../../05-Windows/PowerShell.md) · [File Server](../03-Roller/File-Server.md)</sub>

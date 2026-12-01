@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Sanallaştırma](README.md) › Hyper-V
+<sub>[🏠 Ana Sayfa](../README.md) › [Sanallaştırma](README.md) › Hyper-V</sub>
 
 # Microsoft Hyper-V
 
@@ -64,4 +64,4 @@ Get-VMNetworkAdapter -VMName "HV-LAB" | Set-VMNetworkAdapter -MacAddressSpoofing
 - Microsoft - Hyper-V on Windows 10/11: https://learn.microsoft.com/virtualization/hyper-v-on-windows/
 
 ---
-İlgili: [Hyper-V ve VMware Birlikte](../05-Windows/Hyper-V-ve-VMware.md) · [VMware ESXi](VMware-ESXi.md) · [Lab Senaryosu](../06-Windows-Server/Lab-Senaryosu-Sirket-IT-Yapisi.md)
+<sub>İlgili: [Hyper-V ve VMware Birlikte](../05-Windows/Hyper-V-ve-VMware.md) · [VMware ESXi](VMware-ESXi.md) · [Lab Senaryosu](../06-Windows-Server/Lab-Senaryosu-Sirket-IT-Yapisi.md)</sub>

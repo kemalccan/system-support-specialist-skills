@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Windows](README.md) › Güç Planı
+<sub>[🏠 Ana Sayfa](../README.md) › [Windows](README.md) › Güç Planı</sub>
 
 # Windows Güç Planları (Notebook Yüksek Performans)
 
@@ -22,4 +22,4 @@ Faydalı raporlar:
 - Microsoft - Powercfg command-line options: https://learn.microsoft.com/windows-hardware/design/device-experiences/powercfg-command-line-options
 
 ---
-İlgili: [Sorun Giderme › Bilgisayar Yavaş](Sorun-Giderme.md#4-bilgisayar-yavaş) · [Windows CLI](Windows-CLI.md)
+<sub>İlgili: [Sorun Giderme › Bilgisayar Yavaş](Sorun-Giderme.md#4-bilgisayar-yavaş) · [Windows CLI](Windows-CLI.md)</sub>

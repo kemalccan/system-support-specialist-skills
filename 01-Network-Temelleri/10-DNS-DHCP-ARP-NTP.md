@@ -1,6 +1,6 @@
-[🏠 Ana Sayfa](../README.md) › [Network Temelleri](README.md) › DNS, DHCP ve ARP
+<sub>[🏠 Ana Sayfa](../README.md) › [Network Temelleri](README.md) › DNS, DHCP ve ARP</sub>
 
-# DNS, DHCP ve ARP Temelleri
+# 🔎 DNS, DHCP, ARP ve NTP Temelleri
 
 ## DNS (Domain Name System)
 İnsanların hatırladığı isimleri (`www.google.com`) bilgisayarların kullandığı IP adreslerine çevirir.
@@ -50,4 +50,4 @@ Aynı ağdaki bir IP adresinin **MAC adresini** bulur.
 - Domain'de hiyerarşi: İstemciler → DC'ler → **PDC Emulator** → dış NTP (`tr.pool.ntp.org`).
 
 ---
-İlgili: [Portlar ve Protokoller](Portlar-ve-Protokoller.md) · [IP Adresleme](IP-Adresleme-ve-Subnetting.md) · [Windows CLI](../05-Windows/Windows-CLI.md)
+<sub>İlgili: [Portlar ve Protokoller](09-Portlar-ve-Protokoller.md) · [IP Adresleme](05-IP-Adresleme-ve-Subnetting.md) · [Windows CLI](../05-Windows/Windows-CLI.md)</sub>

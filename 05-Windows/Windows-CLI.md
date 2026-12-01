@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Windows](README.md) › Windows CLI
+<sub>[🏠 Ana Sayfa](../README.md) › [Windows](README.md) › Windows CLI</sub>
 
 # Windows Komutları (CMD)
 
@@ -104,4 +104,4 @@
 - DonanımHaber - Windows CMD komutları: https://www.donanimhaber.com/windows-cmd-komutlari-ve-kodlari--160039
 
 ---
-İlgili: [PowerShell](PowerShell.md) · [Sorun Giderme](Sorun-Giderme.md) · [Ağ İzleme](../03-Network-Security/Ag-Izleme.md) · [Windows Server Komutları](../06-Windows-Server/README.md#server-komutları)
+<sub>İlgili: [PowerShell](PowerShell.md) · [Sorun Giderme](Sorun-Giderme.md) · [Ağ İzleme](../03-Network-Security/Ag-Izleme.md) · [Windows Server Komutları](../06-Windows-Server/README.md#server-komutları)</sub>

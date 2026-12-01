@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › Sanallaştırma
+<sub>[🏠 Ana Sayfa](../README.md) › Sanallaştırma</sub>
 
 # ☁️ Sanallaştırma (Virtualization)
 
@@ -39,4 +39,8 @@ Sanallaştırma, tek bir fiziksel sunucu üzerinde birden fazla izole işletim s
 - **Microsoft Hyper-V:** Windows Server ile birlikte gelir (Standard: 2 VM lisansı, Datacenter: sınırsız).
 
 ---
-Önceki: [🖥️ Windows Server](../06-Windows-Server/README.md) · Sonraki: [💾 Yedekleme - Veeam](../08-Yedekleme-Veeam/README.md)
+<p align="center">
+<a href="../06-Windows-Server/README.md"><img src="https://img.shields.io/badge/%C3%96nceki-Windows_Server-005a9e?style=flat-square" alt="Önceki Windows Server"></a>
+<a href="../README.md"><img src="https://img.shields.io/badge/Ana-Sayfa-24292f?style=flat-square" alt="Ana Sayfa"></a>
+<a href="../08-Yedekleme-Veeam/README.md"><img src="https://img.shields.io/badge/Sonraki-Yedekleme_--_Veeam-00b336?style=flat-square" alt="Sonraki Yedekleme - Veeam"></a>
+</p>

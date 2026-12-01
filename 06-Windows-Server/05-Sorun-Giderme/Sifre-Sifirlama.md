@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › Parola Sıfırlama
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › Parola Sıfırlama</sub>
 
 # Windows Server Parola Sıfırlama (Desteklenen Yöntemler)
 
@@ -49,4 +49,4 @@ Domain'e katılmış bir bilgisayarın yerel admin parolası unutulduysa ve LAPS
 - Microsoft - Reset DSRM administrator password: https://learn.microsoft.com/troubleshoot/windows-server/active-directory/reset-directory-services-restore-mode-admin-pwd
 
 ---
-İlgili: [AD PowerShell](../02-Active-Directory/AD-PowerShell.md) · [FSMO ve ADC](../02-Active-Directory/FSMO-ve-ADC.md) · [Disk Harf Atama](Disk-Harf-Atama.md)
+<sub>İlgili: [AD PowerShell](../02-Active-Directory/AD-PowerShell.md) · [FSMO ve ADC](../02-Active-Directory/FSMO-ve-ADC.md) · [Disk Harf Atama](Disk-Harf-Atama.md)</sub>

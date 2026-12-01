@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Windows](README.md) › Hosts Engelleme Listesi
+<sub>[🏠 Ana Sayfa](../README.md) › [Windows](README.md) › Hosts Engelleme Listesi</sub>
 
 # Hosts Dosyası ile Engelleme (Windows Update / Telemetri)
 
@@ -4143,4 +4143,4 @@
 ```
 
 ---
-İlgili: [Windows CLI](Windows-CLI.md) · [WSUS](../06-Windows-Server/03-Roller/WSUS.md) · [Web Arama Kapatma](Web-Arama-Kapatma.md)
+<sub>İlgili: [Windows CLI](Windows-CLI.md) · [WSUS](../06-Windows-Server/03-Roller/WSUS.md) · [Web Arama Kapatma](Web-Arama-Kapatma.md)</sub>

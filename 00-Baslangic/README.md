@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › Başlangıç
+<sub>[🏠 Ana Sayfa](../README.md) › Başlangıç</sub>
 
 # 🚀 Başlangıç: Bu Rehber Nasıl Kullanılır?
 
@@ -15,21 +15,35 @@ flowchart LR
     C --> D[04 Fortigate]
     A --> E[05 Windows]
     E --> F[06 Windows Server]
+    F --> K[11 Microsoft 365]
     F --> G[07 Sanallaştırma]
     G --> H[08 Yedekleme]
     F --> I[09 Linux]
     H --> J[10 Git & GitHub]
+    K --> L[Ekler: Süreçler, Mülakat, Kariyer]
+    J --> L
 ```
-1. **[Network Temelleri](../01-Network-Temelleri/README.md)** — OSI, IP, subnetting, portlar. Her şeyin temeli.
-2. **[Cisco](../02-Cisco/README.md)** — Switch/router yapılandırma, VLAN, STP, routing. ([CCNA Yol Haritası](../02-Cisco/CCNA-Yol-Haritasi.md))
-3. **[Network Security](../03-Network-Security/README.md)** — Hardening, izleme, tarama.
-4. **[Fortinet Fortigate](../04-Fortinet-Fortigate/README.md)** — Firewall policy, NAT, VPN.
-5. **[Windows](../05-Windows/README.md)** — İstemci komutları ve sorun giderme.
-6. **[Windows Server](../06-Windows-Server/README.md)** — AD, DNS, DHCP, GPO, WSUS. ([Lab Senaryosu](../06-Windows-Server/Lab-Senaryosu-Sirket-IT-Yapisi.md))
-7. **[Sanallaştırma](../07-Sanallastirma/README.md)** — VMware ESXi, Hyper-V.
-8. **[Yedekleme - Veeam](../08-Yedekleme-Veeam/README.md)** — 3-2-1, Veeam B&R.
-9. **[Linux](../09-Linux/README.md)** — Temel komutlar, AlmaLinux.
-10. **[Git & GitHub](../10-Git-GitHub/README.md)** — Kendi notlarını ve script'lerini sürümlü sakla.
+| # | Bölüm | Ne öğrenirsiniz? |
+|:-:|---|---|
+| 01 | **[Network Temelleri](../01-Network-Temelleri/README.md)** | OSI, kablolama, Ethernet, IP/subnetting, IPv6, routing, Wi-Fi, güvenlik, QoS, WAN/bulut, sorun giderme, ağ tasarımı — her şeyin temeli |
+| 02 | **[Cisco](../02-Cisco/README.md)** | Switch/router yapılandırma, VLAN, STP, routing, HSRP, güvenlik, yönetim ve otomasyon ([CCNA Yol Haritası](../02-Cisco/CCNA-Yol-Haritasi.md)) |
+| 03 | **[Network Security](../03-Network-Security/README.md)** | Hardening, ağ izleme, Nmap, hping |
+| 04 | **[Fortinet Fortigate](../04-Fortinet-Fortigate/README.md)** | Policy, NAT/VIP, güvenlik profilleri, LDAP/FSSO, VPN, SD-WAN, HA |
+| 05 | **[Windows](../05-Windows/README.md)** | Komutlar, sorun giderme, kurulum/imaj, Windows 11, BitLocker, profiller, yazıcılar |
+| 06 | **[Windows Server](../06-Windows-Server/README.md)** | AD, DNS, DHCP, GPO, File Server, DFS, NPS, AD CS, WSUS ([Lab Senaryosu](../06-Windows-Server/Lab-Senaryosu-Sirket-IT-Yapisi.md)) |
+| 07 | **[Sanallaştırma](../07-Sanallastirma/README.md)** | VMware ESXi, Hyper-V, lisanslama |
+| 08 | **[Yedekleme - Veeam](../08-Yedekleme-Veeam/README.md)** | 3-2-1, Veeam B&R |
+| 09 | **[Linux](../09-Linux/README.md)** | Temel komutlar, AlmaLinux |
+| 10 | **[Git & GitHub](../10-Git-GitHub/README.md)** | Notlarınızı ve scriptlerinizi sürümlü saklamak |
+| 11 | **[Microsoft 365](../11-Microsoft-365/README.md)** | Entra ID, MFA/Conditional Access, Exchange Online, Intune/Autopilot, Teams/OneDrive |
+| 📚 | **[Ekler](../Ekler/README.md)** | IT destek süreçleri (ITIL), donanım/RAID, mülakat soruları, kariyer ve sertifikalar, sözlük |
+
+### Role Göre Kısa Yol
+| Hedef rol | Önce | Sonra |
+|---|---|---|
+| **Help Desk (L1)** | 01 (01-10, 16) · 05 · 11 · [IT Süreçleri](../Ekler/IT-Destek-Surecleri.md) | 06 (AD kullanıcı, GPO, DNS, DHCP) |
+| **Sistem Destek (L2)** | 01 · 05 · 06 · 11 | 02 · 04 · 07 · 08 |
+| **Network** | 01 (tamamı) · 02 · 03 | 04 · 11-14 (Wi-Fi, güvenlik, QoS, WAN) |
 
 ## Lab Ortamı Kurmak (Ücretsiz)
 | İhtiyaç | Araç | Not |
@@ -59,4 +73,7 @@ flowchart LR
 > Bu repo kişisel öğrenme notlarından oluşturulmuş bir rehberdir. Komutları **önce lab ortamında** deneyin. Üretim ortamında değişiklik yapmadan önce yedek alın ve kurumunuzun değişiklik yönetimi süreçlerine uyun. Ürün sürümleri değiştikçe menü adları ve komutlar farklılık gösterebilir; her sayfanın sonundaki resmi kaynakları kontrol edin.
 
 ---
-Sonraki: [🌐 Network Temelleri](../01-Network-Temelleri/README.md)
+<p align="center">
+<a href="../README.md"><img src="https://img.shields.io/badge/Ana-Sayfa-24292f?style=flat-square" alt="Ana Sayfa"></a>
+<a href="../01-Network-Temelleri/README.md"><img src="https://img.shields.io/badge/Sonraki-Network_Temelleri-0969da?style=flat-square" alt="Sonraki Network Temelleri"></a>
+</p>

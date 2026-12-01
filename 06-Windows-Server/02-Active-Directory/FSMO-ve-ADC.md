@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › FSMO Rolleri ve ADC
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › FSMO Rolleri ve ADC</sub>
 
 # Active Directory FSMO Rolleri ve Additional Domain Controller (ADC)
 
@@ -88,4 +88,4 @@ Move-ADDirectoryServerOperationMasterRole -Identity "DCSRV02" -OperationMasterRo
 - Microsoft - Transfer or seize FSMO roles: https://learn.microsoft.com/troubleshoot/windows-server/active-directory/transfer-or-seize-operation-master-roles-in-ad-ds
 
 ---
-İlgili: [Kurulum ve AD DS](../01-Kurulum/Kurulum-ve-AD-DS.md) · [AD PowerShell](AD-PowerShell.md) · [GPO](GPO.md) · [Lab Senaryosu](../Lab-Senaryosu-Sirket-IT-Yapisi.md)
+<sub>İlgili: [Kurulum ve AD DS](../01-Kurulum/Kurulum-ve-AD-DS.md) · [AD PowerShell](AD-PowerShell.md) · [GPO](GPO.md) · [Lab Senaryosu](../Lab-Senaryosu-Sirket-IT-Yapisi.md)</sub>

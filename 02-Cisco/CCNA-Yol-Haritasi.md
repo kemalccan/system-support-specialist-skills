@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Cisco](README.md) › CCNA Yol Haritası
+<sub>[🏠 Ana Sayfa](../README.md) › [Cisco](README.md) › CCNA Yol Haritası</sub>
 
 # CCNA PROJECT - Yol Haritası ve Kontrol Listesi
 
@@ -52,9 +52,20 @@ Bu liste, bir CCNA lab projesinde (Packet Tracer / GNS3 / EVE-NG) uygulanan tekn
 7. [NAT / PAT](03-Routing/NAT-PAT.md)
 8. [OSPF](03-Routing/OSPF.md)
 9. [ACL](04-Guvenlik/ACL.md)
+10. [HSRP (FHRP)](03-Routing/HSRP.md)
+11. [IPv6](03-Routing/IPv6-Yapilandirma.md)
+
+## IP SERVICES, WIRELESS ve AUTOMATION
+1. [NTP, Syslog, SNMP, SSH, TFTP/SCP yedekleme](06-Yonetim-ve-Otomasyon/Cihaz-Yonetimi.md)
+2. [QoS kavramları](../01-Network-Temelleri/13-QoS-ve-VoIP.md)
+3. [Wireless / WLC](06-Yonetim-ve-Otomasyon/Wireless-WLC.md)
+4. [Network Automation (REST, JSON, Ansible)](06-Yonetim-ve-Otomasyon/Network-Automation.md)
+5. [Güvenlik temelleri](../01-Network-Temelleri/12-Ag-Guvenligi-Temelleri.md)
+
+> CCNA 200-301 **v1.1** sınavının son günü 2 Şubat 2027; **v2.0** 3 Şubat 2027'de başlıyor → [Kariyer ve Sertifikalar](../Ekler/Kariyer-ve-Sertifikalar.md#cisco)
 
 ## Proje Planlama Kontrol Listesi
-- [ ] Topoloji çizimi ve IP planı ([Subnetting](../01-Network-Temelleri/IP-Adresleme-ve-Subnetting.md))
+- [ ] Topoloji çizimi ve IP planı ([Subnetting](../01-Network-Temelleri/05-IP-Adresleme-ve-Subnetting.md))
 - [ ] VLAN planı (Data / Voice / Management / Native / BlackHole)
 - [ ] Temel yapılandırma tüm cihazlarda
 - [ ] Switching (VLAN, trunk, EtherChannel, STP root seçimi)

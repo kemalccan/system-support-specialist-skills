@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › WSUS
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › WSUS</sub>
 
 # WSUS (Windows Server Update Services) Kurulum ve Yapılandırılması
 
@@ -131,4 +131,4 @@ WSUS veritabanı zamanla şişer ve konsol yavaşlar:
 - Microsoft - WSUS deployment: https://learn.microsoft.com/windows-server/administration/windows-server-update-services/deploy/deploy-windows-server-update-services
 
 ---
-İlgili: [GPO](../02-Active-Directory/GPO.md) · [Scripts](../Scripts/README.md) · [IIS](IIS.md) · [Hosts ile Update Engelleme](../../05-Windows/Hosts-Engelleme-Listesi.md)
+<sub>İlgili: [GPO](../02-Active-Directory/GPO.md) · [Scripts](../Scripts/README.md) · [IIS](IIS.md) · [Hosts ile Update Engelleme](../../05-Windows/Hosts-Engelleme-Listesi.md)</sub>

@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Network Temelleri](README.md) › OSI ve TCP/IP
+<sub>[🏠 Ana Sayfa](../README.md) › [Network Temelleri](README.md) › OSI ve TCP/IP</sub>
 
 # OSI ve TCP/IP Modeli
 
@@ -50,6 +50,36 @@ Alıcı tarafta tersi yapılır (de-encapsulation).
 
 **TCP 3-Way Handshake:** `SYN` → `SYN-ACK` → `ACK`. Bağlantı kapatma: `FIN` / `ACK` (veya `RST` ile ani kapanma).
 
+## IPv4 Başlığı (Önemli Alanlar)
+| Alan | Açıklama |
+|---|---|
+| Version | 4 |
+| DSCP / ECN | QoS önceliklendirme → [QoS](13-QoS-ve-VoIP.md) |
+| Total Length | Paketin toplam boyutu |
+| Identification, Flags, Fragment Offset | Parçalama (fragmentation). **DF (Don't Fragment)** biti set ise router paketi parçalamaz, ICMP hatası döner |
+| **TTL** (Time To Live) | Her router'da 1 azalır, 0 olunca paket atılır (döngü koruması). Windows varsayılan 128, Linux 64, Cisco 255 |
+| **Protocol** | İçerik: `1` ICMP, `6` TCP, `17` UDP, `50` ESP, `89` OSPF |
+| Header Checksum | Başlık hata kontrolü |
+| **Source / Destination IP** | Kaynak ve hedef IP |
+
+## ICMP (Internet Control Message Protocol)
+IP'nin hata bildirme ve test protokolüdür (Layer 3, port kullanmaz).
+| Type | Mesaj | Nerede görülür |
+|---|---|---|
+| 0 | Echo Reply | `ping` cevabı |
+| 3 | Destination Unreachable | Code 0 ağ, 1 host, 3 port ulaşılamaz; Code 4 "fragmentation needed" (MTU sorunu) |
+| 5 | Redirect | Daha iyi gateway var |
+| 8 | Echo Request | `ping` isteği |
+| 11 | Time Exceeded | TTL bitti → `tracert` her hop'tan bu mesajı alarak yolu çıkarır |
+- `ping` cevabı "Request timed out" → paket veya cevap bir yerde düşüyor (firewall ICMP'yi engelliyor olabilir; Windows varsayılan olarak ping'e cevap vermez).
+- "Destination host unreachable" (gateway'den) → router hedefe yol bilmiyor veya hedef ARP'a cevap vermiyor.
+- `tracert` (Windows) ICMP, Linux `traceroute` varsayılan UDP kullanır.
+
+## Port Numaraları ve Soket
+- **Port:** Bir cihazdaki uygulamayı/servisi tanımlar (0-65535). Sunucular sabit portlarda dinler (HTTPS 443), istemciler rastgele **ephemeral** portlardan (49152-65535) bağlanır.
+- **Soket:** IP + port (örn. `192.168.1.10:443`). Bir bağlantı: kaynak IP:port + hedef IP:port + protokol (**5-tuple**) ile tanımlanır; firewall ve NAT tabloları bu bilgiyi tutar.
+- Liste: [Portlar ve Protokoller](09-Portlar-ve-Protokoller.md)
+
 ## Unicast, Broadcast, Multicast
 - **Unicast:** Tek bir hedefe (1'e 1).
 - **Broadcast:** Ağdaki herkese (`255.255.255.255` veya ağın broadcast adresi; MAC `FF:FF:FF:FF:FF:FF`). Router'lar broadcast'i geçirmez.
@@ -61,4 +91,4 @@ Alıcı tarafta tersi yapılır (de-encapsulation).
 - Sadece **yerel ağ** içinde anlamlıdır; router'dan geçerken frame'deki MAC adresleri değişir, IP adresleri (NAT yoksa) değişmez.
 
 ---
-İlgili: [IP Adresleme ve Subnetting](IP-Adresleme-ve-Subnetting.md) · [Portlar ve Protokoller](Portlar-ve-Protokoller.md) · [VLAN](../02-Cisco/02-Switching/VLAN.md)
+<sub>İlgili: [IP Adresleme ve Subnetting](05-IP-Adresleme-ve-Subnetting.md) · [Portlar ve Protokoller](09-Portlar-ve-Protokoller.md) · [VLAN](../02-Cisco/02-Switching/VLAN.md)</sub>

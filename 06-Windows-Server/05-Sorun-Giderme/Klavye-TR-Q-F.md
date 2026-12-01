@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › Klavye TR-Q / TR-F
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › Klavye TR-Q / TR-F</sub>
 
 # Windows Server İçin Klavye Düzeni (TR-Q / TR-F / US) Değişikliği
 
@@ -26,4 +26,4 @@ Copy-UserInternationalSettingsToSystem -WelcomeScreen $true -NewUser $true   # S
 - Oturumda düzenler arası geçiş: `Win + Space` veya `Alt + Shift`.
 
 ---
-İlgili: [Windows Server README](../README.md)
+<sub>İlgili: [Windows Server README](../README.md)</sub>

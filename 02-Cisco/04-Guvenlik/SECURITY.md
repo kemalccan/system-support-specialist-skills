@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › Switch Security
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › Switch Security</sub>
 
 # Switch Güvenliği (Layer 2 Security)
 
@@ -118,4 +118,4 @@ Switch/router'a SSH ile sadece yönetim PC'sinin bağlanabilmesi:
 Detay: [ACL](ACL.md)
 
 ---
-İlgili: [Network Hardening](../../03-Network-Security/Network-Hardening.md) · [VLAN](../02-Switching/VLAN.md) · [STP](../02-Switching/STP.md) · [CCNA Yol Haritası](../CCNA-Yol-Haritasi.md)
+<sub>İlgili: [Network Hardening](../../03-Network-Security/Network-Hardening.md) · [VLAN](../02-Switching/VLAN.md) · [STP](../02-Switching/STP.md) · [CCNA Yol Haritası](../CCNA-Yol-Haritasi.md)</sub>

@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › Group Policy (GPO)
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › Group Policy (GPO)</sub>
 
 # Active Directory Group Policy (GPO)
 
@@ -60,4 +60,4 @@ GPO, domaindeki kullanıcı ve bilgisayarlara merkezi olarak ayar uygulamayı sa
 - Microsoft Edge ADMX şablonları: https://www.microsoft.com/edge/business/download
 
 ---
-İlgili: [AD PowerShell](AD-PowerShell.md) · [RDP](../03-Roller/RDP.md) · [WSUS](../03-Roller/WSUS.md) · [Network Security](../../03-Network-Security/README.md)
+<sub>İlgili: [AD PowerShell](AD-PowerShell.md) · [RDP](../03-Roller/RDP.md) · [WSUS](../03-Roller/WSUS.md) · [Network Security](../../03-Network-Security/README.md)</sub>

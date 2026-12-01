@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › Disk Harf Atama
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › Disk Harf Atama</sub>
 
 # Diskpart ile Harf Atanmamış Bir Volume'e Sürücü Harfi Atama
 
@@ -24,4 +24,4 @@ Set-Partition -DiskNumber 1 -PartitionNumber 2 -NewDriveLetter E
 ```
 
 ---
-İlgili: [KB5034439 / WinRE](KB5034439-WinRE.md) · [Şifre Sıfırlama](Sifre-Sifirlama.md)
+<sub>İlgili: [KB5034439 / WinRE](KB5034439-WinRE.md) · [Şifre Sıfırlama](Sifre-Sifirlama.md)</sub>

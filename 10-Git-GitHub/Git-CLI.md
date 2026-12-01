@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Git & GitHub](README.md) › Git CLI
+<sub>[🏠 Ana Sayfa](../README.md) › [Git & GitHub](README.md) › Git CLI</sub>
 
 # Git Komutları
 
@@ -74,4 +74,4 @@ GitHub, `git push` için hesap parolasını kabul etmez. Seçenekler:
 - **SSH anahtarı:** `ssh-keygen -t ed25519 -C "mail@ornek.com"` → `~/.ssh/id_ed25519.pub` içeriğini GitHub → Settings → SSH and GPG keys'e ekleyin.
 
 ---
-İlgili: [Markdown Rehberi](Markdown-Rehberi.md) · [Git & GitHub](README.md)
+<sub>İlgili: [Markdown Rehberi](Markdown-Rehberi.md) · [Git & GitHub](README.md)</sub>

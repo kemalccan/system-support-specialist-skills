@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › InterVLAN - Router on a Stick
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › InterVLAN - Router on a Stick</sub>
 
 # Configure Inter-VLAN Routing - Router on a Stick
 
@@ -75,4 +75,4 @@ Router(config-subif)#encapsulation dot1Q 99 native
 - PC1 → `ping 172.16.20.10`
 
 ---
-İlgili: [Layer 3 Switch InterVLAN](InterVLAN-Layer3-Switch.md) · [VLAN](../02-Switching/VLAN.md) · [Router DHCP](Router-DHCP.md)
+<sub>İlgili: [Layer 3 Switch InterVLAN](InterVLAN-Layer3-Switch.md) · [VLAN](../02-Switching/VLAN.md) · [Router DHCP](Router-DHCP.md)</sub>

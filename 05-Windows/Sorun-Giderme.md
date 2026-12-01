@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Windows](README.md) › Sorun Giderme
+<sub>[🏠 Ana Sayfa](../README.md) › [Windows](README.md) › Sorun Giderme</sub>
 
 # Windows İstemci Sorun Giderme (Help Desk Kontrol Listesi)
 
@@ -70,4 +70,4 @@ net start wuauserv
 - Sağ panel → **Filter Current Log** ile Event ID'ye göre filtreleyin.
 
 ---
-İlgili: [Windows CLI](Windows-CLI.md) · [PowerShell](PowerShell.md) · [Network Temelleri › Sorun Giderme Metodolojisi](../01-Network-Temelleri/README.md#sorun-giderme-metodolojisi)
+<sub>İlgili: [Windows CLI](Windows-CLI.md) · [PowerShell](PowerShell.md) · [Network Temelleri › Sorun Giderme Metodolojisi](../01-Network-Temelleri/README.md#sorun-giderme-metodolojisi)</sub>

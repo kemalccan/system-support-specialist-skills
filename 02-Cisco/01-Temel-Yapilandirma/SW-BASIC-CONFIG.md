@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › Temel Yapılandırma
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › Temel Yapılandırma</sub>
 
 # Cisco Switch / Router Temel Yapılandırma (Basic Configuration)
 
@@ -131,4 +131,4 @@ SSH için 4 şart: **hostname** (varsayılan `Switch`/`Router` olmamalı), **ip 
 - `Switch#show users` --- bağlı kullanıcılar
 
 ---
-İlgili: [CCNA Yol Haritası](../CCNA-Yol-Haritasi.md) · [Şifre Kurtarma](Sifre-Kurtarma.md) · [Network Hardening](../../03-Network-Security/Network-Hardening.md) · [Show Komutları](../05-Troubleshooting/Show-Komutlari.md)
+<sub>İlgili: [CCNA Yol Haritası](../CCNA-Yol-Haritasi.md) · [Şifre Kurtarma](Sifre-Kurtarma.md) · [Network Hardening](../../03-Network-Security/Network-Hardening.md) · [Show Komutları](../05-Troubleshooting/Show-Komutlari.md)</sub>

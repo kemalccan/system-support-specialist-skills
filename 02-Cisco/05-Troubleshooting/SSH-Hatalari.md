@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › SSH Hataları
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › SSH Hataları</sub>
 
 # SSH Hataları ve SSH Komutları
 
@@ -57,4 +57,4 @@ RouterName(config)# ip ssh server algorithm mac hmac-sha2-256 hmac-sha2-512
 - `Router# show crypto key mypubkey rsa` --- RSA anahtarı
 
 ---
-İlgili: [Temel Yapılandırma › SSH](../01-Temel-Yapilandirma/SW-BASIC-CONFIG.md#sshline-hattı-ayarları) · [Linux Temel Komutlar](../../09-Linux/Linux-Temel-Komutlar.md)
+<sub>İlgili: [Temel Yapılandırma › SSH](../01-Temel-Yapilandirma/SW-BASIC-CONFIG.md#sshline-hattı-ayarları) · [Linux Temel Komutlar](../../09-Linux/Linux-Temel-Komutlar.md)</sub>

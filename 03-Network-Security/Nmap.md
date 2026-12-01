@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Network Security](README.md) › Nmap
+<sub>[🏠 Ana Sayfa](../README.md) › [Network Security](README.md) › Nmap</sub>
 
 # Nmap - Port Tarama ve Ağ Keşfi
 
@@ -40,4 +40,4 @@ Nmap, açık kaynaklı ağ keşif ve güvenlik denetim aracıdır. İndirme (Win
 - RDP (3389) açık bırakılmış makineler → `nmap -p 3389 --open 192.168.1.0/24`
 
 ---
-İlgili: [Portlar ve Protokoller](../01-Network-Temelleri/Portlar-ve-Protokoller.md) · [Hping](Hping.md) · [Ağ İzleme](Ag-Izleme.md)
+<sub>İlgili: [Portlar ve Protokoller](../01-Network-Temelleri/09-Portlar-ve-Protokoller.md) · [Hping](Hping.md) · [Ağ İzleme](Ag-Izleme.md)</sub>

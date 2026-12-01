@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › Static Routing + NAT Lab
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › Static Routing + NAT Lab</sub>
 
 # Lab: 2 Router Arası Static Routing + Loopback + NAT (VMware/ESXi Üzerinde)
 
@@ -97,4 +97,4 @@ Router2(config)# ip nat inside source list 1 interface gi2 overload
 > - VMware'de router'ın WAN arayüzü **Bridged** olmalı; ESXi'de vSwitch'te Promiscuous/Forged Transmits gerekebilir.
 
 ---
-İlgili: [Static Routing](Static-Routing.md) · [NAT / PAT](NAT-PAT.md) · [ACL](../04-Guvenlik/ACL.md) · [VMware ESXi](../../07-Sanallastirma/VMware-ESXi.md)
+<sub>İlgili: [Static Routing](Static-Routing.md) · [NAT / PAT](NAT-PAT.md) · [ACL](../04-Guvenlik/ACL.md) · [VMware ESXi](../../07-Sanallastirma/VMware-ESXi.md)</sub>

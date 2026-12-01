@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › Windows Server Backup
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › Windows Server Backup</sub>
 
 # Windows Server Backup ve DC Yedekleme
 
@@ -39,4 +39,4 @@ wbadmin get items -version:12/01/2026-02:00                    --- yedeğin içe
 - Microsoft - wbadmin: https://learn.microsoft.com/windows-server/administration/windows-commands/wbadmin
 
 ---
-İlgili: [Veeam Backup](../../08-Yedekleme-Veeam/README.md) · [File Server › Shadow Copies](../03-Roller/File-Server.md#gölge-kopyalar-shadow-copies--previous-versions) · [Şifre Sıfırlama › DSRM](../05-Sorun-Giderme/Sifre-Sifirlama.md#3-dsrm-directory-services-restore-mode-parolası)
+<sub>İlgili: [Veeam Backup](../../08-Yedekleme-Veeam/README.md) · [File Server › Shadow Copies](../03-Roller/File-Server.md#gölge-kopyalar-shadow-copies--previous-versions) · [Şifre Sıfırlama › DSRM](../05-Sorun-Giderme/Sifre-Sifirlama.md#3-dsrm-directory-services-restore-mode-parolası)</sub>

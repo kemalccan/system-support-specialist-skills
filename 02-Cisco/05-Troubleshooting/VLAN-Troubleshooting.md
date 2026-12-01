@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › VLAN Troubleshooting
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › VLAN Troubleshooting</sub>
 
 # VLAN'larda Hata Giderme
 
@@ -44,4 +44,4 @@ Aynı VLAN'daki iki PC birbirine ping atamıyorsa veya InterVLAN çalışmıyors
    - ACL: `show access-lists`
 
 ---
-İlgili: [VLAN](../02-Switching/VLAN.md) · [Show Komutları](Show-Komutlari.md) · [Network Troubleshooting](../../01-Network-Temelleri/README.md#sorun-giderme-metodolojisi)
+<sub>İlgili: [VLAN](../02-Switching/VLAN.md) · [Show Komutları](Show-Komutlari.md) · [Network Troubleshooting](../../01-Network-Temelleri/README.md#sorun-giderme-metodolojisi)</sub>

@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › Şifre Kurtarma
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › Şifre Kurtarma</sub>
 
 # Cisco Switch / Router Şifre Kurtarma (Password Recovery)
 
@@ -38,4 +38,4 @@
 - Cisco - Troubleshoot Password Recovery in Cisco IOS and IOS XE Routers (ISR G2, ISR4000, ASR1000, ISR1000): https://www.cisco.com/c/en/us/support/docs/ios-nx-os-software/ios-xe-16/217045-troubleshoot-password-recovery-in-cisco.html
 
 ---
-İlgili: [Temel Yapılandırma](SW-BASIC-CONFIG.md) · [Network Hardening](../../03-Network-Security/Network-Hardening.md)
+<sub>İlgili: [Temel Yapılandırma](SW-BASIC-CONFIG.md) · [Network Hardening](../../03-Network-Security/Network-Hardening.md)</sub>

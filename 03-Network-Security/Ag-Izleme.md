@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Network Security](README.md) › Ağ İzleme
+<sub>[🏠 Ana Sayfa](../README.md) › [Network Security](README.md) › Ağ İzleme</sub>
 
 # Network İzleme (Ağ Trafiğini Görmek)
 
@@ -54,4 +54,4 @@ Windows için uygulama bazlı bant genişliği izleme ve sınırlama aracıdır.
 - **iperf3**: iki nokta arası gerçek bant genişliği testi — `iperf3 -s` (sunucu), `iperf3 -c 192.168.1.10` (istemci)
 
 ---
-İlgili: [Nmap](Nmap.md) · [Hping](Hping.md) · [Windows CLI](../05-Windows/Windows-CLI.md) · [Fortigate Troubleshooting (sniffer)](../04-Fortinet-Fortigate/Troubleshooting.md)
+<sub>İlgili: [Nmap](Nmap.md) · [Hping](Hping.md) · [Windows CLI](../05-Windows/Windows-CLI.md) · [Fortigate Troubleshooting (sniffer)](../04-Fortinet-Fortigate/Troubleshooting.md)</sub>

@@ -1,8 +1,8 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › DNS
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › DNS</sub>
 
 # DNS (Domain Name System) - DNS Manager
 
-DNS, isimleri IP adreslerine (ve tersini) çevirir. Active Directory tamamen DNS'e bağımlıdır: istemciler DC'leri DNS'teki **SRV kayıtları** ile bulur. DNS kavramları için: [DNS ve DHCP Temelleri](../../01-Network-Temelleri/DNS-ve-DHCP-Temelleri.md)
+DNS, isimleri IP adreslerine (ve tersini) çevirir. Active Directory tamamen DNS'e bağımlıdır: istemciler DC'leri DNS'teki **SRV kayıtları** ile bulur. DNS kavramları için: [DNS ve DHCP Temelleri](../../01-Network-Temelleri/10-DNS-DHCP-ARP-NTP.md)
 
 - Kısayol: `dnsmgmt.msc`
 - DC kurulurken "DNS Server" seçilirse otomatik kurulur ve **AD-integrated** zone oluşturulur (zone verisi AD ile replike olur).
@@ -62,4 +62,4 @@ DHCP ile IP alan istemcilerin eski dinamik kayıtları birikebilir. Sunucu Prope
 - **İsim çözülmüyor:** İstemci DNS'i yanlış (DC yerine modem/8.8.8.8), zone'da kayıt yok veya forwarder çalışmıyor.
 
 ---
-İlgili: [DHCP](DHCP.md) · [Kurulum ve AD DS](../01-Kurulum/Kurulum-ve-AD-DS.md) · [IIS (DNS kaydı ile site yayınlama)](IIS.md)
+<sub>İlgili: [DHCP](DHCP.md) · [Kurulum ve AD DS](../01-Kurulum/Kurulum-ve-AD-DS.md) · [IIS (DNS kaydı ile site yayınlama)](IIS.md)</sub>

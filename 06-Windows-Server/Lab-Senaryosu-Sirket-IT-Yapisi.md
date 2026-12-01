@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Windows Server](README.md) › Lab Senaryosu
+<sub>[🏠 Ana Sayfa](../README.md) › [Windows Server](README.md) › Lab Senaryosu</sub>
 
 # Lab Senaryosu: Şirket IT Yapısı ve Envanteri
 
@@ -124,7 +124,7 @@
 ## 6. Lab'de Uygulama Sırası ve İlgili Sayfalar
 | Adım | Yapılacak | Sayfa |
 |---|---|---|
-| 1 | IP planı ve VLAN'lar (İstanbul 192.168.16.0/24, Kocaeli 192.168.17.0/24) | [Subnetting](../01-Network-Temelleri/IP-Adresleme-ve-Subnetting.md) · [VLAN](../02-Cisco/02-Switching/VLAN.md) |
+| 1 | IP planı ve VLAN'lar (İstanbul 192.168.16.0/24, Kocaeli 192.168.17.0/24) | [Subnetting](../01-Network-Temelleri/05-IP-Adresleme-ve-Subnetting.md) · [VLAN](../02-Cisco/02-Switching/VLAN.md) |
 | 2 | Sanallaştırma ortamı | [Sanallaştırma](../07-Sanallastirma/README.md) |
 | 3 | DC01 kurulumu, AD DS, DNS | [Kurulum ve AD DS](01-Kurulum/Kurulum-ve-AD-DS.md) · [DNS](03-Roller/DNS.md) |
 | 4 | DHCP (her VLAN için scope) | [DHCP](03-Roller/DHCP.md) |
@@ -133,9 +133,14 @@
 | 7 | GPO'lar (parola, kilitleme, RDP, WSUS) | [GPO](02-Active-Directory/GPO.md) · [RDP](03-Roller/RDP.md) |
 | 8 | File Server ve izinler | [File Server](03-Roller/File-Server.md) |
 | 9 | WSUS | [WSUS](03-Roller/WSUS.md) |
+| 9a | Kurumsal CA (LDAPS, Wi-Fi sertifikaları) | [AD CS](03-Roller/AD-CS-Sertifika.md) |
+| 9b | Kurumsal Wi-Fi (802.1X) | [NPS / RADIUS](03-Roller/NPS-RADIUS.md) |
+| 9c | Yazıcılar | [Print Server](03-Roller/Print-Server.md) |
 | 10 | İstanbul ↔ Kocaeli bağlantısı | [RRAS](03-Roller/RRAS.md) veya [Fortigate Site-to-Site VPN](../04-Fortinet-Fortigate/VPN.md) |
 | 11 | Uzaktan erişim VPN | [RRAS VPN](03-Roller/VPN-Client-to-Site.md) · [Fortigate VPN](../04-Fortinet-Fortigate/VPN.md) |
-| 12 | Kocaeli RODC | [Kurulum ve AD DS › RODC](01-Kurulum/Kurulum-ve-AD-DS.md) |
+| 12 | Kocaeli site'ı ve RODC | [AD Sites ve Trust](02-Active-Directory/AD-Sites-ve-Trust.md) |
+| 12a | Lokasyonlar arası dosya erişimi | [DFS](03-Roller/DFS.md) |
+| 12b | Microsoft 365 hibrit kimlik | [Entra ID](../11-Microsoft-365/Entra-ID-ve-Hibrit-Kimlik.md) |
 | 13 | Yedekleme | [Veeam](../08-Yedekleme-Veeam/Veeam-Backup-Replication.md) |
 | 14 | Güvenlik sıkılaştırma | [Network Hardening](../03-Network-Security/Network-Hardening.md) |
 

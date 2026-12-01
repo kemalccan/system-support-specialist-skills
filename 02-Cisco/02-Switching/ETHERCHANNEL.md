@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › EtherChannel
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › EtherChannel</sub>
 
 # EtherChannel (Link Aggregation)
 
@@ -100,4 +100,4 @@ Switch(config-if)#switchport trunk native vlan 99
 - `Switch#show spanning-tree` --- STP'nin Po1'i tek port olarak gördüğünü doğrulama
 
 ---
-İlgili: [Layer 3 EtherChannel (routed port)](../03-Routing/Layer3-Routed-Port-EtherChannel.md) · [STP](STP.md) · [VLAN](VLAN.md)
+<sub>İlgili: [Layer 3 EtherChannel (routed port)](../03-Routing/Layer3-Routed-Port-EtherChannel.md) · [STP](STP.md) · [VLAN](VLAN.md)</sub>

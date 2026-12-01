@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › NAT / PAT
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › NAT / PAT</sub>
 
 # NAT / PAT (Network Address Translation)
 
@@ -51,4 +51,4 @@ Router(config)# ip nat inside source list 1 interface Gi0/0 overload
 - Default route yok → paket çevrilir ama dışarı çıkamaz.
 
 ---
-İlgili: [Static Routing + NAT Lab](Static-Routing-NAT-Lab.md) · [ACL](../04-Guvenlik/ACL.md) · [Fortigate Policy & NAT](../../04-Fortinet-Fortigate/Firewall-Policy-NAT-VIP.md)
+<sub>İlgili: [Static Routing + NAT Lab](Static-Routing-NAT-Lab.md) · [ACL](../04-Guvenlik/ACL.md) · [Fortigate Policy & NAT](../../04-Fortinet-Fortigate/Firewall-Policy-NAT-VIP.md)</sub>

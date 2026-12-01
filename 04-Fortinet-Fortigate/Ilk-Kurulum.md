@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Fortigate](README.md) › İlk Kurulum
+<sub>[🏠 Ana Sayfa](../README.md) › [Fortigate](README.md) › İlk Kurulum</sub>
 
 # Fortigate İlk Kurulum ve Sonrası Yapılacaklar
 
@@ -66,4 +66,4 @@
 > Policy'ler **yukarıdan aşağıya** okunur, ilk eşleşen uygulanır. En altta görünmeyen bir **Implicit Deny** vardır.
 
 ---
-İlgili: [Firewall Policy, NAT ve VIP](Firewall-Policy-NAT-VIP.md) · [CLI](CLI.md) · [Network Hardening](../03-Network-Security/Network-Hardening.md)
+<sub>İlgili: [Firewall Policy, NAT ve VIP](Firewall-Policy-NAT-VIP.md) · [CLI](CLI.md) · [Network Hardening](../03-Network-Security/Network-Hardening.md)</sub>

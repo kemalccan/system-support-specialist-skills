@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Sanallaştırma](README.md) › VMware Lisanslama
+<sub>[🏠 Ana Sayfa](../README.md) › [Sanallaştırma](README.md) › VMware Lisanslama</sub>
 
 # VMware Lisanslama (Broadcom Sonrası Güncel Durum)
 
@@ -33,4 +33,4 @@ Ticari üretim ortamlarında vSphere Foundation (VVF) / VMware Cloud Foundation 
 > ⚠️ İnternette "ücretsiz/test edilmiş VMware key" adıyla paylaşılan listeler Broadcom tarafından yayınlanmamıştır; bunlar sızdırılmış veya korsan anahtarlardır, kullanılmaları lisans ihlalidir. Yukarıdaki resmi ücretsiz seçenekler lab ihtiyacının tamamını karşılar.
 
 ---
-İlgili: [VMware ESXi](VMware-ESXi.md) · [Windows Server Lisanslama](../06-Windows-Server/01-Kurulum/Lisanslama.md) · [Veeam](../08-Yedekleme-Veeam/README.md)
+<sub>İlgili: [VMware ESXi](VMware-ESXi.md) · [Windows Server Lisanslama](../06-Windows-Server/01-Kurulum/Lisanslama.md) · [Veeam](../08-Yedekleme-Veeam/README.md)</sub>

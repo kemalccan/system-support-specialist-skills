@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Windows](README.md) › Başlat Menüsü Web Aramasını Kapatma
+<sub>[🏠 Ana Sayfa](../README.md) › [Windows](README.md) › Başlat Menüsü Web Aramasını Kapatma</sub>
 
 # Windows Başlat Menüsü / Arama Çubuğundaki Web (Bing) Sonuçlarını Kapatma
 
@@ -26,4 +26,4 @@ reg add "HKCU\SOFTWARE\Policies\Microsoft\Windows\Explorer" /v DisableSearchBoxS
 - Microsoft Topluluk: https://answers.microsoft.com/tr-tr/windows/forum/all/arama-%C3%A7ubu%C4%9Fundaki-web/f4fc90ff-b0df-49bf-92e1-a47a2e57e762
 
 ---
-İlgili: [Windows CLI](Windows-CLI.md) · [GPO](../06-Windows-Server/02-Active-Directory/GPO.md)
+<sub>İlgili: [Windows CLI](Windows-CLI.md) · [GPO](../06-Windows-Server/02-Active-Directory/GPO.md)</sub>

@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Windows](README.md) › Hyper-V ve VMware Workstation Birlikte
+<sub>[🏠 Ana Sayfa](../README.md) › [Windows](README.md) › Hyper-V ve VMware Workstation Birlikte</sub>
 
 # Hyper-V ve VMware Workstation'ı Aynı Bilgisayarda Kullanmak
 
@@ -36,4 +36,4 @@ bcdedit /enum | findstr -i hypervisorlaunchtype
 - Broadcom KB - VMware Workstation ve Hyper-V/VBS birlikte çalışma: https://knowledge.broadcom.com/external/article?legacyId=76918
 
 ---
-İlgili: [Hyper-V](../07-Sanallastirma/Hyper-V.md) · [VMware ESXi](../07-Sanallastirma/VMware-ESXi.md) · [Sanallaştırma](../07-Sanallastirma/README.md)
+<sub>İlgili: [Hyper-V](../07-Sanallastirma/Hyper-V.md) · [VMware ESXi](../07-Sanallastirma/VMware-ESXi.md) · [Sanallaştırma](../07-Sanallastirma/README.md)</sub>

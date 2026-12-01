@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Git & GitHub](README.md) › Markdown Rehberi
+<sub>[🏠 Ana Sayfa](../README.md) › [Git & GitHub](README.md) › Markdown Rehberi</sub>
 
 # Markdown Rehberi (GitHub Flavored Markdown)
 
@@ -93,4 +93,4 @@ Gizli içerik
 - GitHub Docs - Basic writing and formatting syntax: https://docs.github.com/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 
 ---
-İlgili: [Git CLI](Git-CLI.md)
+<sub>İlgili: [Git CLI](Git-CLI.md)</sub>

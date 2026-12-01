@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › Scripts
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › Scripts</sub>
 
 # Scripts
 

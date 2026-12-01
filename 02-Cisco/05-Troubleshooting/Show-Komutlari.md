@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › Show Komutları
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › Show Komutları</sub>
 
 # Cisco Show Komutları (Cheat Sheet)
 
@@ -46,4 +46,4 @@
 > Windows tarafındaki ağ komutları (`arp -a`, `netstat -r`, `nslookup` vb.) için: [Windows CLI](../../05-Windows/Windows-CLI.md)
 
 ---
-İlgili: [VLAN Troubleshooting](VLAN-Troubleshooting.md) · [Temel Yapılandırma](../01-Temel-Yapilandirma/SW-BASIC-CONFIG.md)
+<sub>İlgili: [VLAN Troubleshooting](VLAN-Troubleshooting.md) · [Temel Yapılandırma](../01-Temel-Yapilandirma/SW-BASIC-CONFIG.md)</sub>

@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › Static Routing
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › Static Routing</sub>
 
 # Static Routing
 
@@ -98,4 +98,4 @@ S    192.168.17.0/24 [1/0] via 10.0.0.1
 - `tracert 192.168.17.100` --- Windows ile yol izleme
 
 ---
-İlgili: [Static Routing + NAT Lab (VMware)](Static-Routing-NAT-Lab.md) · [OSPF](OSPF.md) · [IP & Subnetting](../../01-Network-Temelleri/IP-Adresleme-ve-Subnetting.md)
+<sub>İlgili: [Static Routing + NAT Lab (VMware)](Static-Routing-NAT-Lab.md) · [OSPF](OSPF.md) · [IP & Subnetting](../../01-Network-Temelleri/05-IP-Adresleme-ve-Subnetting.md)</sub>

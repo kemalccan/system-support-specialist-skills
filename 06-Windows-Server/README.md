@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › Windows Server
+<sub>[🏠 Ana Sayfa](../README.md) › Windows Server</sub>
 
 # 🖥️ Windows Server
 
@@ -9,6 +9,7 @@ Windows Server 2019 / 2022 / 2025 üzerinde Active Directory, temel sunucu rolle
 |---|---|
 | [Kurulum ve AD DS](01-Kurulum/Kurulum-ve-AD-DS.md) | Adım adım kurulum, forest/domain, domain adı seçimi, RODC, DSRM, istemciyi domaine alma |
 | [Lisanslama](01-Kurulum/Lisanslama.md) | DISM ile sürüm değiştirme, slmgr, KMS/MAK, GVLK, CAL |
+| [Server Core ve Windows Admin Center](01-Kurulum/Server-Core-ve-WAC.md) | sconfig, Core'da PowerShell yapılandırma, RSAT, WAC, Azure Arc |
 
 ## 02 - Active Directory
 | Sayfa | Konu |
@@ -16,6 +17,7 @@ Windows Server 2019 / 2022 / 2025 üzerinde Active Directory, temel sunucu rolle
 | [FSMO Rolleri ve ADC](02-Active-Directory/FSMO-ve-ADC.md) | 5 FSMO rolü, ek DC kurulumu, replikasyon, rol taşıma |
 | [Group Policy (GPO)](02-Active-Directory/GPO.md) | LSDOU, sık kullanılan GPO ayarları ve yolları, hariç tutma |
 | [AD Kullanıcı/Grup Yönetimi ve PowerShell](02-Active-Directory/AD-PowerShell.md) | OU tasarımı, AGDLP, PowerShell, CSV ile toplu kullanıcı, Recycle Bin |
+| [AD Sites, Replikasyon ve Trust](02-Active-Directory/AD-Sites-ve-Trust.md) | Site/subnet, site link, repadmin, RODC, trust türleri |
 
 ## 03 - Roller
 | Sayfa | Konu |
@@ -23,6 +25,10 @@ Windows Server 2019 / 2022 / 2025 üzerinde Active Directory, temel sunucu rolle
 | [DNS](03-Roller/DNS.md) | Zone'lar, kayıt türleri, forwarder, scavenging |
 | [DHCP](03-Roller/DHCP.md) | Scope, exclusion, lease, option, reservation, relay, failover |
 | [File Server](03-Roller/File-Server.md) | Share vs NTFS izinleri, ABE, shadow copy, FSRM |
+| [DFS](03-Roller/DFS.md) | DFS Namespaces ve DFS Replication |
+| [Print Server](03-Roller/Print-Server.md) | Yazıcı paylaşımı, GPO ile dağıtım, PrintBrm, Universal Print |
+| [NPS / RADIUS](03-Roller/NPS-RADIUS.md) | 802.1X Wi-Fi, VPN ve cihaz girişi için RADIUS, PEAP/EAP-TLS |
+| [AD CS (Sertifika Hizmetleri)](03-Roller/AD-CS-Sertifika.md) | Kurumsal CA, şablonlar, auto-enrollment, LDAPS |
 | [IIS](03-Roller/IIS.md) | Web sitesi yayınlama, binding, HTTPS |
 | [RDP](03-Roller/RDP.md) | GPO ile RDP, NLA, uzaktan kapatma, güvenlik |
 | [RRAS](03-Roller/RRAS.md) | Static route, RIP, NAT |
@@ -66,4 +72,8 @@ Windows Server 2019 / 2022 / 2025 üzerinde Active Directory, temel sunucu rolle
 - Windows Admin Center (tarayıcıdan sunucu yönetimi): https://learn.microsoft.com/windows-server/manage/windows-admin-center/overview
 
 ---
-Önceki: [🪟 Windows](../05-Windows/README.md) · Sonraki: [☁️ Sanallaştırma](../07-Sanallastirma/README.md)
+<p align="center">
+<a href="../05-Windows/README.md"><img src="https://img.shields.io/badge/%C3%96nceki-Windows-0078d4?style=flat-square" alt="Önceki Windows"></a>
+<a href="../README.md"><img src="https://img.shields.io/badge/Ana-Sayfa-24292f?style=flat-square" alt="Ana Sayfa"></a>
+<a href="../07-Sanallastirma/README.md"><img src="https://img.shields.io/badge/Sonraki-Sanalla%C5%9Ft%C4%B1rma-1f883d?style=flat-square" alt="Sonraki Sanallaştırma"></a>
+</p>

@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › Router DHCP
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › Router DHCP</sub>
 
 # Cisco Router / L3 Switch Üzerinde DHCP Server
 
@@ -50,4 +50,4 @@ Router(dhcp-config)#default-router 192.168.10.1
 - İstemci (Windows): `ipconfig /release` → `ipconfig /renew`
 
 ---
-İlgili: [DHCP Temelleri (DORA)](../../01-Network-Temelleri/DNS-ve-DHCP-Temelleri.md) · [Windows Server DHCP](../../06-Windows-Server/03-Roller/DHCP.md) · [DHCP Snooping](../04-Guvenlik/SECURITY.md#5-dhcp-snooping)
+<sub>İlgili: [DHCP Temelleri (DORA)](../../01-Network-Temelleri/10-DNS-DHCP-ARP-NTP.md) · [Windows Server DHCP](../../06-Windows-Server/03-Roller/DHCP.md) · [DHCP Snooping](../04-Guvenlik/SECURITY.md#5-dhcp-snooping)</sub>

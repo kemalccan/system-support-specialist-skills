@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › VPN Client-to-Site (RRAS)
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › VPN Client-to-Site (RRAS)</sub>
 
 # Client-to-Site VPN Bağlantısı Yapılandırması (RRAS)
 
@@ -45,4 +45,4 @@
 - Microsoft - Remote Access (VPN): https://learn.microsoft.com/windows-server/remote/remote-access/remote-access
 
 ---
-İlgili: [RRAS](RRAS.md) · [Fortigate VPN](../../04-Fortinet-Fortigate/VPN.md) · [AD Kullanıcı Yönetimi](../02-Active-Directory/AD-PowerShell.md)
+<sub>İlgili: [RRAS](RRAS.md) · [Fortigate VPN](../../04-Fortinet-Fortigate/VPN.md) · [AD Kullanıcı Yönetimi](../02-Active-Directory/AD-PowerShell.md)</sub>

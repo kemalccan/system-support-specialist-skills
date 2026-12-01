@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Yedekleme](README.md) › Veeam PowerShell
+<sub>[🏠 Ana Sayfa](../README.md) › [Yedekleme](README.md) › Veeam PowerShell</sub>
 
 # Veeam PowerShell Komutları
 
@@ -24,4 +24,4 @@
 - Veeam PowerShell Reference: https://helpcenter.veeam.com/docs/backup/powershell/getting_started.html
 
 ---
-İlgili: [Veeam Backup & Replication](Veeam-Backup-Replication.md) · [PowerShell (Temel)](../05-Windows/PowerShell.md)
+<sub>İlgili: [Veeam Backup & Replication](Veeam-Backup-Replication.md) · [PowerShell (Temel)](../05-Windows/PowerShell.md)</sub>

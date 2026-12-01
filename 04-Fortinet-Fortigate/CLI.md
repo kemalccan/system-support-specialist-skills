@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Fortigate](README.md) › CLI
+<sub>[🏠 Ana Sayfa](../README.md) › [Fortigate](README.md) › CLI</sub>
 
 # Fortigate CLI Komutları
 
@@ -114,4 +114,4 @@ end
 - `execute factoryreset` --- ⚠️ fabrika ayarlarına döner, tüm config silinir
 
 ---
-İlgili: [Troubleshooting](Troubleshooting.md) · [İlk Kurulum](Ilk-Kurulum.md) · [Firewall Policy](Firewall-Policy-NAT-VIP.md)
+<sub>İlgili: [Troubleshooting](Troubleshooting.md) · [İlk Kurulum](Ilk-Kurulum.md) · [Firewall Policy](Firewall-Policy-NAT-VIP.md)</sub>

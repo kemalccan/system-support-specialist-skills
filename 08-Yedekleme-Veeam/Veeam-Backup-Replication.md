@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Yedekleme](README.md) › Veeam Backup & Replication
+<sub>[🏠 Ana Sayfa](../README.md) › [Yedekleme](README.md) › Veeam Backup & Replication</sub>
 
 # Veeam Backup & Replication (VBR) - Yapılan İşlemler
 
@@ -69,4 +69,4 @@ Ana ekranda **Home → Backups → Disk** → yedeğe sağ tık veya üst menüd
 - Veeam Community Edition: https://www.veeam.com/products/free/backup-recovery.html
 
 ---
-İlgili: [Veeam PowerShell](Veeam-PowerShell.md) · [Windows Server Backup](../06-Windows-Server/04-Yedekleme/Windows-Server-Backup.md) · [VMware ESXi](../07-Sanallastirma/VMware-ESXi.md)
+<sub>İlgili: [Veeam PowerShell](Veeam-PowerShell.md) · [Windows Server Backup](../06-Windows-Server/04-Yedekleme/Windows-Server-Backup.md) · [VMware ESXi](../07-Sanallastirma/VMware-ESXi.md)</sub>

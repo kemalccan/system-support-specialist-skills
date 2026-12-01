@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Windows](README.md) › PowerShell
+<sub>[🏠 Ana Sayfa](../README.md) › [Windows](README.md) › PowerShell</sub>
 
 # WINDOWS PowerShell Komutları
 
@@ -66,4 +66,4 @@ Active Directory komutları için bkz. **[AD PowerShell](../06-Windows-Server/02
 | `ls` / `dir` / `gci` | `Get-ChildItem` |
 
 ---
-İlgili: [Windows CLI](Windows-CLI.md) · [AD PowerShell](../06-Windows-Server/02-Active-Directory/AD-PowerShell.md) · [Ağ İzleme](../03-Network-Security/Ag-Izleme.md)
+<sub>İlgili: [Windows CLI](Windows-CLI.md) · [AD PowerShell](../06-Windows-Server/02-Active-Directory/AD-PowerShell.md) · [Ağ İzleme](../03-Network-Security/Ag-Izleme.md)</sub>

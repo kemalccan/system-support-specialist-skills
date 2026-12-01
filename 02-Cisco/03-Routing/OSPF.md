@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › OSPF
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › OSPF</sub>
 
 # OSPF (Open Shortest Path First) - Single Area
 
@@ -59,4 +59,4 @@ Router1(config-router)#default-information originate
 - `show ip ospf database`
 
 ---
-İlgili: [Static Routing](Static-Routing.md) · [IP & Subnetting (wildcard mask)](../../01-Network-Temelleri/IP-Adresleme-ve-Subnetting.md)
+<sub>İlgili: [Static Routing](Static-Routing.md) · [IP & Subnetting (wildcard mask)](../../01-Network-Temelleri/05-IP-Adresleme-ve-Subnetting.md)</sub>

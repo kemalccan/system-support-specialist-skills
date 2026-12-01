@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › Git & GitHub
+<sub>[🏠 Ana Sayfa](../README.md) › Git & GitHub</sub>
 
 # 🐙 Git & GitHub
 
@@ -30,4 +30,8 @@ Sistem destek uzmanı için kullanım alanları:
 - GitHub Desktop (grafik arayüz): https://desktop.github.com
 
 ---
-Önceki: [🐧 Linux](../09-Linux/README.md) · Sonraki: [📚 Ekler](../Ekler/Sozluk.md)
+<p align="center">
+<a href="../09-Linux/README.md"><img src="https://img.shields.io/badge/%C3%96nceki-Linux-bf8700?style=flat-square" alt="Önceki Linux"></a>
+<a href="../README.md"><img src="https://img.shields.io/badge/Ana-Sayfa-24292f?style=flat-square" alt="Ana Sayfa"></a>
+<a href="../11-Microsoft-365/README.md"><img src="https://img.shields.io/badge/Sonraki-Microsoft_365-d83b01?style=flat-square" alt="Sonraki Microsoft 365"></a>
+</p>

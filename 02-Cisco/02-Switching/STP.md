@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › STP
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › STP</sub>
 
 # STP (Spanning Tree Protocol)
 
@@ -78,4 +78,4 @@ Otomatik kurtarma (opsiyonel):
 - `Switch#show interfaces status err-disabled`
 
 ---
-İlgili: [EtherChannel](ETHERCHANNEL.md) · [Switch Security](../04-Guvenlik/SECURITY.md) · [Network Hardening](../../03-Network-Security/Network-Hardening.md)
+<sub>İlgili: [EtherChannel](ETHERCHANNEL.md) · [Switch Security](../04-Guvenlik/SECURITY.md) · [Network Hardening](../../03-Network-Security/Network-Hardening.md)</sub>

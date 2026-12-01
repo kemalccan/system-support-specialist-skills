@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › Lisanslama
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › Lisanslama</sub>
 
 # Windows Server Lisanslama ve Sürüm Değiştirme
 
@@ -53,4 +53,4 @@ Windows Server'a bağlanan her **kullanıcı veya cihaz** için Windows Server C
 - Microsoft - KMS activation planning: https://learn.microsoft.com/windows-server/get-started/kms-activation-planning
 
 ---
-İlgili: [Kurulum ve AD DS](Kurulum-ve-AD-DS.md) · [VMware Lisanslama](../../07-Sanallastirma/VMware-Lisanslama.md)
+<sub>İlgili: [Kurulum ve AD DS](Kurulum-ve-AD-DS.md) · [VMware Lisanslama](../../07-Sanallastirma/VMware-Lisanslama.md)</sub>

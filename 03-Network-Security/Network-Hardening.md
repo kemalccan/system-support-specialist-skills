@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Network Security](README.md) › Network Hardening
+<sub>[🏠 Ana Sayfa](../README.md) › [Network Security](README.md) › Network Hardening</sub>
 
 # Network Cihazları için Hardening / Sıkılaştırma
 
@@ -114,4 +114,4 @@ Detay: [Switch Security](../02-Cisco/04-Guvenlik/SECURITY.md#5-dhcp-snooping)
 - CIS Benchmarks (Cisco IOS): https://www.cisecurity.org/benchmark/cisco
 
 ---
-İlgili: [Switch Security](../02-Cisco/04-Guvenlik/SECURITY.md) · [Fortigate İlk Kurulum (sıkılaştırma)](../04-Fortinet-Fortigate/Ilk-Kurulum.md) · [Ağ İzleme](Ag-Izleme.md)
+<sub>İlgili: [Switch Security](../02-Cisco/04-Guvenlik/SECURITY.md) · [Fortigate İlk Kurulum (sıkılaştırma)](../04-Fortinet-Fortigate/Ilk-Kurulum.md) · [Ağ İzleme](Ag-Izleme.md)</sub>

@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › ACL
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › ACL</sub>
 
 # ACL (Access Control List)
 
@@ -60,4 +60,4 @@ Bkz. [Switch Security › ACL for VTY](SECURITY.md#9-acl-for-vty-interfaces)
 - `clear access-list counters`
 
 ---
-İlgili: [Switch Security](SECURITY.md) · [NAT / PAT](../03-Routing/NAT-PAT.md) · [Fortigate Firewall Policy](../../04-Fortinet-Fortigate/Firewall-Policy-NAT-VIP.md)
+<sub>İlgili: [Switch Security](SECURITY.md) · [NAT / PAT](../03-Routing/NAT-PAT.md) · [Fortigate Firewall Policy](../../04-Fortinet-Fortigate/Firewall-Policy-NAT-VIP.md)</sub>

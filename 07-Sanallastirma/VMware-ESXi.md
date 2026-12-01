@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Sanallaştırma](README.md) › VMware ESXi
+<sub>[🏠 Ana Sayfa](../README.md) › [Sanallaştırma](README.md) › VMware ESXi</sub>
 
 # VMware ESXi Kurulumu ve Temel Yönetim
 
@@ -64,4 +64,4 @@
 - VMware vSphere Documentation: https://techdocs.broadcom.com (VMware vSphere → ESXi Installation and Setup)
 
 ---
-İlgili: [VMware Lisanslama](VMware-Lisanslama.md) · [Hyper-V](Hyper-V.md) · [Static Routing + NAT Lab (ESXi üzerinde)](../02-Cisco/03-Routing/Static-Routing-NAT-Lab.md) · [Veeam ile VM yedekleme](../08-Yedekleme-Veeam/Veeam-Backup-Replication.md)
+<sub>İlgili: [VMware Lisanslama](VMware-Lisanslama.md) · [Hyper-V](Hyper-V.md) · [Static Routing + NAT Lab (ESXi üzerinde)](../02-Cisco/03-Routing/Static-Routing-NAT-Lab.md) · [Veeam ile VM yedekleme](../08-Yedekleme-Veeam/Veeam-Backup-Replication.md)</sub>

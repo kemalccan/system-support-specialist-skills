@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Fortigate](README.md) › Firewall Policy, NAT ve VIP
+<sub>[🏠 Ana Sayfa](../README.md) › [Fortigate](README.md) › Firewall Policy, NAT ve VIP</sub>
 
 # Firewall Policy, NAT ve Virtual IP (VIP)
 
@@ -61,4 +61,4 @@ end
 - Trafik eşleşmiyorsa: [Troubleshooting › debug flow](Troubleshooting.md#debug-flow)
 
 ---
-İlgili: [İlk Kurulum](Ilk-Kurulum.md) · [VPN](VPN.md) · [Cisco NAT](../02-Cisco/03-Routing/NAT-PAT.md) · [Cisco ACL](../02-Cisco/04-Guvenlik/ACL.md)
+<sub>İlgili: [İlk Kurulum](Ilk-Kurulum.md) · [VPN](VPN.md) · [Cisco NAT](../02-Cisco/03-Routing/NAT-PAT.md) · [Cisco ACL](../02-Cisco/04-Guvenlik/ACL.md)</sub>

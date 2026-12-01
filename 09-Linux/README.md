@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › Linux
+<sub>[🏠 Ana Sayfa](../README.md) › Linux</sub>
 
 # 🐧 Linux
 
@@ -19,4 +19,8 @@ Sistem destek uzmanı olarak karşılaşılan Linux sunucular (web, Zabbix, Veea
 > CentOS Linux 7'nin desteği 30 Haziran 2024'te, CentOS 8'in desteği 2021 sonunda sona erdi; yeni RHEL uyumlu kurulumlar için AlmaLinux veya Rocky Linux tercih edilir.
 
 ---
-Önceki: [💾 Yedekleme - Veeam](../08-Yedekleme-Veeam/README.md) · Sonraki: [🐙 Git & GitHub](../10-Git-GitHub/README.md)
+<p align="center">
+<a href="../08-Yedekleme-Veeam/README.md"><img src="https://img.shields.io/badge/%C3%96nceki-Yedekleme_--_Veeam-00b336?style=flat-square" alt="Önceki Yedekleme - Veeam"></a>
+<a href="../README.md"><img src="https://img.shields.io/badge/Ana-Sayfa-24292f?style=flat-square" alt="Ana Sayfa"></a>
+<a href="../10-Git-GitHub/README.md"><img src="https://img.shields.io/badge/Sonraki-Git_%26_GitHub-24292f?style=flat-square" alt="Sonraki Git & GitHub"></a>
+</p>

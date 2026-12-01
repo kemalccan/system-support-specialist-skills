@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Network Temelleri](README.md) › IP Adresleme ve Subnetting
+<sub>[🏠 Ana Sayfa](../README.md) › [Network Temelleri](README.md) › IP Adresleme ve Subnetting</sub>
 
 # IP Adresleme ve Subnetting
 
@@ -101,17 +101,11 @@ Cisco ACL ve OSPF'te kullanılır: **255.255.255.255 − subnet mask**. `0` = e�
 - `/24` → `0.0.0.255`, `/30` → `0.0.0.3`, tek host → `0.0.0.0` (veya `host` anahtar kelimesi)
 - Bkz. [ACL](../02-Cisco/04-Guvenlik/ACL.md#wildcard-mask)
 
-## IPv6 Temelleri
-- 128 bit, 8 grup hex, `:` ile ayrılır: `2001:0db8:0000:0000:0000:ff00:0042:8329`
-- Kısaltma: Baştaki sıfırlar atılır, ardışık sıfır grupları **bir kez** `::` ile yazılır → `2001:db8::ff00:42:8329`
-- Broadcast yoktur (multicast kullanılır). NAT genelde kullanılmaz.
-| Tür | Önek | Açıklama |
-|---|---|---|
-| Global Unicast | `2000::/3` | İnternette yönlendirilebilir (public) |
-| Link-Local | `fe80::/10` | Her arayüzde otomatik, sadece yerel link |
-| Unique Local | `fc00::/7` (pratikte `fd00::/8`) | Private'a benzer |
-| Loopback | `::1` | localhost |
-- Tipik LAN prefix'i **/64**.
+## IPv6
+IPv6 adresleme, SLAAC, DHCPv6 ve NDP için ayrı sayfa: **[IPv6](07-IPv6.md)**
+
+## Alıştırmalar
+Binary/hex dönüşüm ve subnetting soruları (cevaplı): **[Subnetting Alıştırmaları](06-Subnetting-Alistirmalari.md)**
 
 ## Hesaplama Araçları
 - Windows: Hesap Makinesi → Programcı modu (binary dönüşüm)
@@ -119,4 +113,4 @@ Cisco ACL ve OSPF'te kullanılır: **255.255.255.255 − subnet mask**. `0` = e�
 - Linux: `ipcalc 192.168.10.0/26`
 
 ---
-İlgili: [OSI ve TCP/IP](OSI-ve-TCP-IP.md) · [Static Routing](../02-Cisco/03-Routing/Static-Routing.md) · [DHCP](../06-Windows-Server/03-Roller/DHCP.md)
+<sub>İlgili: [OSI ve TCP/IP](02-OSI-ve-TCP-IP.md) · [Static Routing](../02-Cisco/03-Routing/Static-Routing.md) · [DHCP](../06-Windows-Server/03-Roller/DHCP.md)</sub>

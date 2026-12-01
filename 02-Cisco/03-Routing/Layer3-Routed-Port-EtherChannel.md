@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › Layer 3 Routed Port / L3 EtherChannel
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › Layer 3 Routed Port / L3 EtherChannel</sub>
 
 # Layer 3 Switch: Routed Port ve Layer 3 EtherChannel
 
@@ -38,4 +38,4 @@ interface port-channel 2
 - `show ip route`
 
 ---
-İlgili: [EtherChannel](../02-Switching/ETHERCHANNEL.md) · [Layer 3 Switch InterVLAN](InterVLAN-Layer3-Switch.md) · [OSPF](OSPF.md)
+<sub>İlgili: [EtherChannel](../02-Switching/ETHERCHANNEL.md) · [Layer 3 Switch InterVLAN](InterVLAN-Layer3-Switch.md) · [OSPF](OSPF.md)</sub>

@@ -1,8 +1,8 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › DHCP
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › DHCP</sub>
 
 # DHCP Server Kurulum ve Yapılandırma
 
-DHCP'nin çalışma mantığı (DORA) için: [DNS ve DHCP Temelleri](../../01-Network-Temelleri/DNS-ve-DHCP-Temelleri.md#dhcp-dynamic-host-configuration-protocol)
+DHCP'nin çalışma mantığı (DORA) için: [DNS ve DHCP Temelleri](../../01-Network-Temelleri/10-DNS-DHCP-ARP-NTP.md#dhcp-dynamic-host-configuration-protocol)
 
 ## Kurulum
 1. **Server Manager → Add Roles and Features → DHCP Server** kurduk.
@@ -57,4 +57,4 @@ Add-DhcpServerInDC -DnsName dc01.ad.kemalck.com      # AD'de yetkilendirme
 ```
 
 ---
-İlgili: [DNS](DNS.md) · [Router DHCP](../../02-Cisco/03-Routing/Router-DHCP.md) · [DHCP Snooping](../../02-Cisco/04-Guvenlik/SECURITY.md#5-dhcp-snooping) · [IP & Subnetting](../../01-Network-Temelleri/IP-Adresleme-ve-Subnetting.md)
+<sub>İlgili: [DNS](DNS.md) · [Router DHCP](../../02-Cisco/03-Routing/Router-DHCP.md) · [DHCP Snooping](../../02-Cisco/04-Guvenlik/SECURITY.md#5-dhcp-snooping) · [IP & Subnetting](../../01-Network-Temelleri/05-IP-Adresleme-ve-Subnetting.md)</sub>

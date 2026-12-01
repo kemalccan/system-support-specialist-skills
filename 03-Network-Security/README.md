@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › Network Security
+<sub>[🏠 Ana Sayfa](../README.md) › Network Security</sub>
 
 # 🛡️ Network Security
 
@@ -25,4 +25,8 @@ Network cihazlarını sıkılaştırma, ağ trafiğini izleme ve güvenlik testl
 - **Yedekleme:** Ransomware'e karşı son savunma hattı → [3-2-1 Kuralı](../08-Yedekleme-Veeam/README.md#3-2-1-yedekleme-kuralı)
 
 ---
-Önceki: [🔌 Cisco](../02-Cisco/README.md) · Sonraki: [🔥 Fortinet Fortigate](../04-Fortinet-Fortigate/README.md)
+<p align="center">
+<a href="../02-Cisco/README.md"><img src="https://img.shields.io/badge/%C3%96nceki-Cisco-1b8ae6?style=flat-square" alt="Önceki Cisco"></a>
+<a href="../README.md"><img src="https://img.shields.io/badge/Ana-Sayfa-24292f?style=flat-square" alt="Ana Sayfa"></a>
+<a href="../04-Fortinet-Fortigate/README.md"><img src="https://img.shields.io/badge/Sonraki-Fortinet_Fortigate-d1242f?style=flat-square" alt="Sonraki Fortinet Fortigate"></a>
+</p>

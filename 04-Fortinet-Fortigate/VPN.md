@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Fortigate](README.md) › VPN
+<sub>[🏠 Ana Sayfa](../README.md) › [Fortigate](README.md) › VPN</sub>
 
 # Fortigate VPN
 
@@ -55,4 +55,4 @@ diagnose debug disable
 Sık hatalar: PSK uyuşmazlığı, proposal uyuşmazlığı ("no matching proposal"), Phase 2 subnet'lerinin iki tarafta birbirinin tersi olmaması, eksik static route veya policy, NAT'ın açık kalması, UDP 500/4500'ün araya giren bir cihazda engellenmesi.
 
 ---
-İlgili: [Firewall Policy](Firewall-Policy-NAT-VIP.md) · [Troubleshooting](Troubleshooting.md) · [Windows RRAS Client-to-Site VPN](../06-Windows-Server/03-Roller/VPN-Client-to-Site.md)
+<sub>İlgili: [Firewall Policy](Firewall-Policy-NAT-VIP.md) · [Troubleshooting](Troubleshooting.md) · [Windows RRAS Client-to-Site VPN](../06-Windows-Server/03-Roller/VPN-Client-to-Site.md)</sub>

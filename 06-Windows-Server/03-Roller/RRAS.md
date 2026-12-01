@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › RRAS
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › RRAS</sub>
 
 # RRAS (Routing and Remote Access Service)
 
@@ -47,4 +47,4 @@ RRAS, Windows Server'ı bir **router**, **NAT cihazı** veya **VPN sunucusu** gi
 - `tracert 192.168.17.10`
 
 ---
-İlgili: [VPN Client-to-Site](VPN-Client-to-Site.md) · [Cisco Static Routing](../../02-Cisco/03-Routing/Static-Routing.md) · [Lab Senaryosu](../Lab-Senaryosu-Sirket-IT-Yapisi.md)
+<sub>İlgili: [VPN Client-to-Site](VPN-Client-to-Site.md) · [Cisco Static Routing](../../02-Cisco/03-Routing/Static-Routing.md) · [Lab Senaryosu](../Lab-Senaryosu-Sirket-IT-Yapisi.md)</sub>

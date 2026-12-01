@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › [Network Security](README.md) › Hping
+<sub>[🏠 Ana Sayfa](../README.md) › [Network Security](README.md) › Hping</sub>
 
 # hping3 - Paket Oluşturma ve Firewall Testi
 
@@ -34,4 +34,4 @@ hping, ağ ve güvenlik testleri için kullanılan bir komut satırı aracıdır
   > Eski yöntem Cygwin üzerinden kaynak koddan derlemekti (https://github.com/antirez/hping), ancak bakımı yapılmadığı için WSL önerilir.
 
 ---
-İlgili: [Nmap](Nmap.md) · [Ağ İzleme (Wireshark)](Ag-Izleme.md) · [Fortigate Troubleshooting](../04-Fortinet-Fortigate/Troubleshooting.md)
+<sub>İlgili: [Nmap](Nmap.md) · [Ağ İzleme (Wireshark)](Ag-Izleme.md) · [Fortigate Troubleshooting](../04-Fortinet-Fortigate/Troubleshooting.md)</sub>

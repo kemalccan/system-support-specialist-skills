@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › VLAN / DTP / VTP
+<sub>[🏠 Ana Sayfa](../../README.md) › [Cisco](../README.md) › VLAN / DTP / VTP</sub>
 
 # VLAN, Trunk, DTP ve VTP
 
@@ -145,4 +145,4 @@ VTP'nin 3 ana modu vardır (+ VTPv3'te `off`):
 - `Switch#show cdp neighbors` --- komşuları görme
 
 ---
-İlgili: [VLAN Troubleshooting](../05-Troubleshooting/VLAN-Troubleshooting.md) · [Switch Security](../04-Guvenlik/SECURITY.md) · [Router on a Stick](../03-Routing/InterVLAN-Router-on-a-Stick.md) · [Layer 3 Switch InterVLAN](../03-Routing/InterVLAN-Layer3-Switch.md)
+<sub>İlgili: [VLAN Troubleshooting](../05-Troubleshooting/VLAN-Troubleshooting.md) · [Switch Security](../04-Guvenlik/SECURITY.md) · [Router on a Stick](../03-Routing/InterVLAN-Router-on-a-Stick.md) · [Layer 3 Switch InterVLAN](../03-Routing/InterVLAN-Layer3-Switch.md)</sub>

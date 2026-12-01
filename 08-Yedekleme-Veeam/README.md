@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../README.md) › Yedekleme - Veeam
+<sub>[🏠 Ana Sayfa](../README.md) › Yedekleme - Veeam</sub>
 
 # 💾 Yedekleme ve Veeam Backup
 
@@ -25,4 +25,8 @@ Günümüzde fidye yazılımlarına (ransomware) karşı **3-2-1-1-0** olarak ge
 - **Snapshot ≠ Yedek; RAID ≠ Yedek; Senkronizasyon (OneDrive) ≠ Yedek.**
 
 ---
-Önceki: [☁️ Sanallaştırma](../07-Sanallastirma/README.md) · Sonraki: [🐧 Linux](../09-Linux/README.md)
+<p align="center">
+<a href="../07-Sanallastirma/README.md"><img src="https://img.shields.io/badge/%C3%96nceki-Sanalla%C5%9Ft%C4%B1rma-1f883d?style=flat-square" alt="Önceki Sanallaştırma"></a>
+<a href="../README.md"><img src="https://img.shields.io/badge/Ana-Sayfa-24292f?style=flat-square" alt="Ana Sayfa"></a>
+<a href="../09-Linux/README.md"><img src="https://img.shields.io/badge/Sonraki-Linux-bf8700?style=flat-square" alt="Sonraki Linux"></a>
+</p>

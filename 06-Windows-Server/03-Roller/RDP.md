@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › RDP
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › RDP</sub>
 
 # RDP (Remote Desktop / Uzak Masaüstü) Yapılandırması
 
@@ -40,4 +40,4 @@ Bilgisayarların bulunduğu OU'ya linklenen yeni bir GPO (örn. `GPO-RDP-Enable`
 - `logoff <oturum_id> /server:SRV01` --- oturumu kapatır
 
 ---
-İlgili: [GPO](../02-Active-Directory/GPO.md) · [Windows Sorun Giderme › RDP](../../05-Windows/Sorun-Giderme.md#7-uzak-masaüstü-rdp-bağlanmıyor) · [Network Security](../../03-Network-Security/README.md)
+<sub>İlgili: [GPO](../02-Active-Directory/GPO.md) · [Windows Sorun Giderme › RDP](../../05-Windows/Sorun-Giderme.md#7-uzak-masaüstü-rdp-bağlanmıyor) · [Network Security](../../03-Network-Security/README.md)</sub>

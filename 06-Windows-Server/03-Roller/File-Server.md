@@ -1,4 +1,4 @@
-[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › File Server
+<sub>[🏠 Ana Sayfa](../../README.md) › [Windows Server](../README.md) › File Server</sub>
 
 # File Server (Dosya Sunucusu) - Paylaşım ve NTFS İzinleri
 
@@ -67,4 +67,4 @@ icacls "D:\Shares\Finans" /grant "KEMALCK\GG_Finans:(OI)(CI)M"   # Modify, alt k
 - Microsoft - SMB overview: https://learn.microsoft.com/windows-server/storage/file-server/file-server-smb-overview
 
 ---
-İlgili: [AD Kullanıcı/Grup Yönetimi](../02-Active-Directory/AD-PowerShell.md) · [GPO](../02-Active-Directory/GPO.md) · [Windows Server Backup](../04-Yedekleme/Windows-Server-Backup.md)
+<sub>İlgili: [AD Kullanıcı/Grup Yönetimi](../02-Active-Directory/AD-PowerShell.md) · [GPO](../02-Active-Directory/GPO.md) · [Windows Server Backup](../04-Yedekleme/Windows-Server-Backup.md)</sub>
