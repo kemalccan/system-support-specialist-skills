@@ -86,11 +86,6 @@ Kaynak: https://www.comptia.org/certifications
 | YouTube Türkçe kanallar | ÇözümPark, Bilgiyolu ve benzeri Türkçe teknik içerikler |
 | **Kendi lab'iniz** | [Lab Senaryosu](../06-Windows-Server/Lab-Senaryosu-Sirket-IT-Yapisi.md) + [Ücretsiz lab araçları](../00-Baslangic/README.md#lab-ortamı-kurmak-ücretsiz) |
 
-## İş Arama İpuçları
-- CV'de sertifikaların yanında **somut deneyimleri** yazın: "AD + DNS + DHCP + WSUS içeren 2 lokasyonlu lab ortamı kurdum", "Fortigate ile site-to-site VPN yapılandırdım".
-- **GitHub portföyü:** Bu repo gibi dokümantasyon ve scriptler, mülakatta güçlü bir referanstır.
-- LinkedIn'de öğrendiklerinizi kısa yazılarla paylaşın.
-- Mülakata hazırlık: [Mülakat Soruları](Mulakat-Sorulari.md)
 
 ---
 <sub>İlgili: [Başlangıç](../00-Baslangic/README.md) · [Mülakat Soruları](Mulakat-Sorulari.md) · [IT Destek Süreçleri](IT-Destek-Surecleri.md)</sub>
